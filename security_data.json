@@ -1,0 +1,12 @@
+{
+  "1027290714436018329": {
+    "enabled": true,
+    "logChannelId": null,
+    "voiceChannelId": "1582801688916402418",
+    "whitelist": [],
+    "antiNukeLimit": 2,
+    "antiSpam": true,
+    "antiLink": true,
+    "antiBot": true
+  }
+}
